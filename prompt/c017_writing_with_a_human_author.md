@@ -77,6 +77,17 @@ The recorded run lost most of its time to ordering, not to writing:
 | Supplementary video and project page planned three times, then dropped | effort in two other sessions | Decide go/no-go on supplements together with the scope. |
 | Integrity checkers available but never run | 19 data corrections found by hand | Put `quantcheck`, `countcheck`, `dupclaim`, `citecheck` and `termcheck` in the pre-version gate. |
 
+## 5. When the numbers come from a separate experiment
+
+The recorded run had a second agent running the experiment, with facts flowing one way into the paper. Both sides later found that the costliest errors were the same ones: numbers sent before it was settled which runs count.
+
+- **Claims, not figures.** A request names the claim it supports ("panel C must show X at time Y"), so the experiment knows which accuracy matters. One week before the results freeze, the paper side sends a one-page claims list, and mining stops at that list.
+- **One lineage file, owned by the experiment.** It lists which runs, branches, windows and exclusions count. Write it before the first number goes out. Every count script reads it, and the paper's source log cites it by commit. In the recorded run, four corrections to the paper traced to its absence.
+- **Per condition and per rule window.** Ask for a number per condition, and per window when the rules changed mid-run. A pooled total is asked for only when the claim is about the pool. A before/after window holds exactly one change.
+- **Definitions before counts.** Agree what counts as a death, a success or the main line before asking how many there were.
+- **One glossary before any render.** Text, figure labels and file names share it.
+- **Conditions freeze a week before the results do.** A later change becomes a new named condition. Live edits to the world are logged as timestamped events that the analysis reads.
+
 ## Checklist (each step)
 
 - [ ] Deliverable type restated and confirmed
