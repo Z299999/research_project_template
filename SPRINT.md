@@ -257,13 +257,13 @@ The retrospective drew on:
 - `#27` three prompts: `c017`–`c019`.
 - `#28` the `#25` lookback names the cycles actually used.
 - `#29` commit sources, not builds; milestones go to `releases/` with a tag.
-- `#30` (this unit) `c017` §5: rules for numbers that come from a separate experiment.
+- `#31` `c017` §5: rules for numbers that come from a separate experiment. It landed in the same commit as this lookback (29fc0a3), so no commit carries `#30`.
 
 **2. Is each still true?**
 
 - `#26` all three tools were tested on a copy of the source paper before commit and have not changed since.
 - `#29` holds, with a caveat that the rule itself states: removing files in a commit does not shrink history.
-- `#30` comes from two retrospectives written independently, one by the paper side and one by the experiment side. Both name the same root cause.
+- `#31` comes from two retrospectives written independently, one by the paper side and one by the experiment side. Both name the same root cause.
 
 **3. What was deferred?**
 
