@@ -186,3 +186,65 @@ not proofs. So the late rounds should be aimed at prose damage (fidelity to sour
 terminology), and the citation-fidelity pass belongs early, not last. A second lesson from the
 same weeks, about choosing problems rather than writing them, is `c016`: run the one calculation
 that decides novelty before committing, and settle what the model means physically first.
+
+## Lookback at `#25`
+
+**1. What did they claim?**
+
+- `#19` `commit.py` keeps a parked message instead of destroying it.
+- `#20`, `#22` `settingcheck` compares a caption to the configuration behind it.
+- `#23` the other half of the park guard (`t03`).
+- `#24` `c015` (the timed sprint) and `c016` (the decisive first calculation).
+
+**2. Is each still true?**
+
+- `#24` still holds, and the project of `#26`–`#28` adds evidence for `c016`. Its most expensive failure was that the claims the data could carry were settled on deadline day.
+- `#19`–`#23` were not re-measured in this unit. Using `commit.py` today, it parked the refused message as promised.
+
+**3. What was deferred?**
+
+- `TODO.md` still lists `t02` as open, although the lookback at `#20` says `#19` closed it. One of the two is wrong, and this lookback did not settle which. Left open rather than guessed.
+- `t03` is still open.
+- `t01` is still the unreplaced example.
+
+**4. What are the next five for?**
+
+`#26`–`#28` distil a second source project, a short paper written with one human approver: three tools, three prompts and a log entry. After that, nothing is planned.
+
+## 2026-12-09: a short paper written with a human author, distilled into `c017`–`c019`
+
+**What the project did.** It produced a 4-page double-blind empirical short paper over six weeks.
+- One person owned the text and approved every step; a co-author fed in through meetings.
+- The run produced 285 commits, 89% of them in the last four days.
+- It ended in a successful submission.
+
+The retrospective drew on:
+- every chat message the owner wrote;
+- the owner's comments on the draft posts;
+- the context summaries;
+- the git history.
+
+**What it got wrong, by cost.**
+- *Ordering.*
+  - Results became usable two days before the deadline, so the framing changed on deadline day.
+  - The draft format changed six times.
+  - The vocabulary settled in the final hours, and three figures had to be re-rendered.
+  - The venue build first ran 26 hours before the deadline.
+- *Figures drawn on taste.* About a third of all commits went to figures, and 3 of 130 figure files were used. Iteration converged only when the owner pointed at a reference image.
+- *The agent acting on the unchecked.*
+  - About 20 facts were stated from memory and retracted.
+  - Eight requests were misread by deliverable type: post or version, structure or draft, which baseline.
+  - Content was cut, and a point deleted, without being asked.
+  - An old standing rule sent emails the owner had stopped wanting.
+  - One scripted edit was committed without its change.
+- *The checkers here were never run.* All 19 data corrections were found by hand.
+
+**What it taught.**
+- A person who approves each step reviews what they are shown. So the program, not memory, must choose three things: the baseline of the diff (`paperdiff.py`), the class the pages are counted in (`to_acm.py`), and the vocabulary (`termcheck.py`).
+- The loop itself (propose, yes, edit, diff, yes, commit) is `c017`.
+- The section-by-section corrections the owner and co-author made are `c018`, so the next draft starts where this one ended.
+- The figure specification that emerged is `c019`.
+- Every tool was tested by breaking what it checks first:
+  - termcheck flagged 26 retired terms in an old version;
+  - paperdiff picked `v13za` over `v13z`;
+  - to_acm reproduced the submitted page count and citation order.
