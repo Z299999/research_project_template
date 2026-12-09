@@ -77,6 +77,11 @@ Files in `prompt/` are reusable prompts invoked by ID:
 - **c016** — The decisive first calculation: before committing to a problem, run
   the one calculation that decides whether it is new, and agree on the physical
   meaning of the model first
+- **c017** — Writing with a human author: propose, get a yes, edit, build venue PDF
+  plus a diff against the last approved baseline (`tools/paperdiff.py`), commit the
+  step alone; never remove content or reword the owner's text unasked
+- **c018** — Empirical short paper checklist, section by section
+- **c019** — Figures and captions: spec and reference image before drawing
 
 Usage: "perform c000 on b00006 chapter 3" means run the reading review prompt on that source.
 
