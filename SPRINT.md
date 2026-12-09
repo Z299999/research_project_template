@@ -198,7 +198,7 @@ that decides novelty before committing, and settle what the model means physical
 
 **2. Is each still true?**
 
-- `#24` still holds, and the project of `#26`–`#28` adds evidence for `c016`. Its most expensive failure was that the claims the data could carry were settled on deadline day.
+- `#24` still holds, and the project of `#26`–`#27` adds evidence for `c016`. Its most expensive failure was that the claims the data could carry were settled on deadline day.
 - `#19`–`#23` were not re-measured in this unit. Using `commit.py` today, it parked the refused message as promised.
 
 **3. What was deferred?**
@@ -209,7 +209,7 @@ that decides novelty before committing, and settle what the model means physical
 
 **4. What are the next five for?**
 
-`#26`–`#28` distil a second source project, a short paper written with one human approver: three tools, three prompts and a log entry. After that, nothing is planned.
+`#26`–`#27` distil a second source project, a short paper written with one human approver: three tools in `#26`, three prompts in `#27`. The log entry rides with this lookback. After that, nothing is planned.
 
 ## 2026-12-09: a short paper written with a human author, distilled into `c017`–`c019`
 
