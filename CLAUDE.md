@@ -126,9 +126,13 @@ Each paper has two identifiers recorded in `literature/bibliography.jsonl`:
 - Keep mathematical writing precise and concise; prefer short paragraphs and display
   equations
 - When reorganizing sections, update both folder names and `main.tex` \input paths
-- The repo may temporarily track some generated LaTeX outputs during active review
-  cycles; respect the current tracked state rather than deleting or untracking files
-  unless asked
+- Commit sources, not builds: `.tex`, `.bib`, figure scripts and their data. Built PDFs,
+  latexdiff outputs, zips and script-rendered figures are rebuilt, not committed (one
+  project reached 1.4 GB, nearly all of it one `main.pdf` committed 70 times). A milestone
+  (submitted, camera-ready, sent to a co-author) goes into `releases/<date>_<what>/` with a
+  git tag on the commit that built it. If a repository still grows too large, remove the big
+  files in a commit and keep their sources; that does not shrink history, which only a
+  rewrite does (it changes every hash, so agree on it first)
 - Commit meaningful source changes only; do not add unrelated caches or artifacts
   unless they are already intentionally tracked
 - Use `TIMELINE.md` to track research progress, advisor feedback, and next steps

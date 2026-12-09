@@ -41,3 +41,8 @@ experiments/*/.runtime_cache/
 # Editor settings
 .vscode/
 .idea/
+
+# Generated paper outputs (commit sources; milestones go to releases/ with a tag)
+writing/*/main-diff*
+writing/*/*.zip
+writing/*/*.docx
