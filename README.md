@@ -28,7 +28,7 @@ drafts/           — email drafts and planning notes for advisor communication
                     (d0001 sample included)
 feedbacks/        — advisor feedback notes and revision records
                     (f0001 sample included)
-prompt/           — reusable AI prompt templates (c000–c016)
+prompt/           — reusable AI prompt templates (c000–c019)
 tools/            — programs that enforce the practices, rather than describing them
   commit.py       — commits with the rules checked BEFORE the commit exists
   lookback.py     — every fifth work unit, re-check the previous five in writing
@@ -37,6 +37,9 @@ tools/            — programs that enforce the practices, rather than describin
   lit_index.py    — literature/ must be a bijection with bibliography.jsonl
   source.py       — what a cited work says, by bib key, in one call
   verify_arxiv.py — check arXiv ids against real titles before downloading
+  paperdiff.py    — change PDF against the last APPROVED baseline; freeze on approval
+  to_acm.py       — write in article, generate the acmart venue file (citation order optional)
+  termcheck.py    — retired terms from GLOSSARY.md, in the text and in figure-script labels
 SPRINT.md         — process log: what the process did and what it got wrong
 TODO.md           — open debts, read aloud by tools/lookback.py
 ```
@@ -82,6 +85,9 @@ Claude Code session:
 | `c014` | Make the corpus retrievable (ranking per artefact class, validating on real misses, recording for later retrieval) |
 | `c015` | Paper sprint: actor, independent critics, steward decision table, 60-minute timeline |
 | `c016` | The decisive first calculation: run the one check that decides novelty before committing to a problem |
+| `c017` | Writing with a human author: the approval loop (one step, diff vs last approved, explicit yes, commit), and planning the season |
+| `c018` | Empirical short paper checklist: abstract in six moves, RQs in place, claim-sentence Results, why-Discussion, wording |
+| `c019` | Figures and captions: spec and reference image first, axes and panels, one-sentence pipeline captions |
 
 Example: *"perform c003 on arXiv:2301.12345"*, *"perform c009 on 'Attention Is All You Need'"*, or *"perform c000 on b00005"*.
 

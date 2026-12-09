@@ -1,6 +1,6 @@
 # tools/
 
-Eight programs. Each one exists because something went wrong repeatedly after being written down
+Each program here exists because something went wrong repeatedly after being written down
 somewhere polite, and each one's docstring tells that story. **Read the docstring before the
 code**; the code is short and the reason is the part that transfers.
 
@@ -13,7 +13,7 @@ A rule that depends on remembering is not a rule. Every practice here was first 
 checklist, obeyed for a while, and then quietly dropped. What made them stick was moving them
 into the path you have to walk anyway: `commit.py` refuses, rather than `CLAUDE.md` reminding.
 
-Checklists are still useful. `prompt/c000`–`c016` are checklists. The difference is that a
+Checklists are still useful. `prompt/c000`–`c019` are checklists. The difference is that a
 checklist teaches and a refusal enforces, and the two fail in opposite directions: a checklist
 fails silently when you are tired, which is exactly when you need it.
 
@@ -69,6 +69,18 @@ of the two places the claim lives.
 
 `texsrc.py` is shared by all of them. A project split across `sections/` is one document, and a
 checker handed only the root file reports clean on text it never opened.
+
+## Writing with a person, the approval layer
+
+| | |
+|---|---|
+| `paperdiff.py` | The change PDF against the last *approved* baseline, picked by the program (natural order, `v13za` after `v13z`), optionally in the venue class on both sides. `--freeze` writes the next baseline, and you run it only after the person says yes. Two redo rounds came from diffing against a baseline someone remembered. |
+| `to_acm.py` | Write in `article`, generate the acmart file: abstract before `\maketitle`, `[!h]` figure → teaserfigure, figures → `figure*`, and `--citeorder` for a bst numbered in citation order. The venue PDF from day one, not 26 hours before the deadline. |
+| `termcheck.py` | The glossary as a refusal: retired terms in `GLOSSARY.md`, searched in the `.tex` and in the string literals of figure scripts, where a grep of the text never looks. |
+
+See `prompt/c017` for the loop these serve. The lesson they share: a person approving each step
+reviews what you show them, so what you show them must be chosen by a program. That means the
+right baseline, the venue's pages, and the words the authors agreed on.
 
 ## Four things none of these can do
 
