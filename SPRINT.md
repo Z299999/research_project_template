@@ -327,3 +327,29 @@ message the owner wrote, the cut log, the transcript's tool timings and the git 
 What went right needed no new prompt. Experiments posted as soon as they ran (`c008`) gave the
 collaborator a place to direct them. The cut log (`c017`) became the appendix's list of cut
 results.
+
+## Lookback at `#35`
+
+**1. What did they claim?**
+
+- `#31` `c017` §5: rules for numbers that come from a separate experiment, plus the `#30` lookback naming it.
+- `#32` `c018` chooses the framing by the kind of paper; `c019` ties each evidence figure to a claim and has figure scripts load cached results.
+- `#33` two prompts: `c020` reading-order review, `c021` course deliverables.
+- `#34` the 12-12 distillation entry; the prompt lists in `CLAUDE.md` and `README.md` run through `c021`.
+
+**2. Is each still true?**
+
+- `#31` holds. Reading it from the experiment side, the second source project confirms every rule in it. Its gap is that it begins where the numbers leave the experiment; how the campaign itself keeps them sound was nowhere. That is the next unit (`c022`).
+- `#32` and `#33` have not been exercised since they landed.
+- `#34` was not quite true: `prompt/command_list.jsonl` stopped at `c019`. It is corrected in the next unit, which adds `c020`–`c022` to it.
+
+**3. What was deferred?**
+
+- `t01` and `t03` are as at `#30`. `t03` was worked around in this very lookback: the index was emptied before committing.
+- `t02` may already be fixed. When this lookback was piped in with the `c022` message parked, `commit.py` refused to overwrite the park instead of losing it. Close `t02` after checking the code, not on this one observation.
+
+**4. What are the next five for?**
+
+`#35` and `#36` distil the experiment side of the 12-09 paper (`c022` and its dated entry). The rest wait for the next source project's retrospective.
+
+The stretch taught one thing: a list that is updated by hand in three places (`CLAUDE.md`, `README.md`, `command_list.jsonl`) drifts in the one nobody reads.
