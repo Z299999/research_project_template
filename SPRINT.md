@@ -401,3 +401,48 @@ There were about 400 commits, 70% of them in the last six days. The retrospectiv
 7. one large job per machine.
 
 `c008` still governs batch experiments; `c022` is for campaigns whose state is the result.
+
+## 2026-12-12: a physical robot built beside its simulator, distilled into `c023`
+
+**What the project did.** Over about two months a human owner built a small wheeled robot by hand:
+- printed parts, bus and hobby servos, a single-board computer;
+- an arena with a charging dock and a ball receiver.
+
+Agent sessions wrote the design notes and manuals, the CAD (in its own repository), the real-hardware controller and a physics-simulator twin. The owner was a beginner in electronics. Every measurement came back as a photo or a message. The device then became the body of the long-lived subjects in `c022`.
+
+The retrospective drew on:
+- the owner's messages over the build;
+- the build's experiment log and as-built manual;
+- the git history of the design, controller and simulator folders.
+
+**What it got wrong, by cost.**
+- *A part broken by one move.* Pivoting the robot while its rear contacts pressed the dock snapped a spring pin. Since then, a hard rule is written per breakage, naming the move.
+- *A simulator built from a drawing.* It reported that delivery was impossible. That went to the owner as a redesign question. The cause was two dimensions taken from an early drawing. With the as-built facts already in the log, delivery worked at once.
+- *An instrument trusted before it was checked.* A reflective IR pair counted deliveries unreliably against what the owner saw.
+- *Interfaces that drifted.* Two servos shipped with the same bus ID. A channel table described the design rather than the wiring. An added gear stage reversed an axis's direction. Each was found by a failed command, not by a check.
+- *Fabrication waste.*
+  - Upright-printed pins snapped.
+  - Tall parts on tree supports failed.
+  - Over-strong supports would not come off.
+  - Some fit loops traded one failure for another.
+- *A subject with no mind.* A sandbox whose model login had expired passed its preflight, and the "life" ran empty. Preflight now asks the subject a question and requires the answer.
+
+**What went right.**
+- Confirm-before-every-print, with each fit change in numbers.
+- An as-built manual section after every assembly step.
+- One API in raw units shared by the simulator and the device.
+- Teleoperation as a control group before any agent life, then a wipe of the rehearsal material.
+- A named fallback platform and a descoped task kept the deadline safe.
+- Changing the object (a hollow ball) instead of the mechanism.
+
+**What was distilled.** `c023`, in eight sections:
+1. facts versus estimates;
+2. one interface in the device's own units;
+3. irreversible physical actions;
+4. fabrication;
+5. working with a beginner builder;
+6. instruments that score;
+7. rehearse with a human controller, then wipe;
+8. keep a retreat.
+
+`c022` still governs the campaign once the subject lives.
