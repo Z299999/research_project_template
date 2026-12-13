@@ -18,3 +18,6 @@
 {"id":"c017","name":"writing_with_a_human_author","title":"Writing a Paper With a Human Author: the Approval Loop","path":"prompt/c017_writing_with_a_human_author.md"}
 {"id":"c018","name":"empirical_short_paper_checklist","title":"Empirical Short Paper: Section-by-Section Checklist","path":"prompt/c018_empirical_short_paper_checklist.md"}
 {"id":"c019","name":"figures_and_captions","title":"Figures and Captions for a Short Paper","path":"prompt/c019_figures_and_captions.md"}
+{"id":"c020","name":"review_in_reading_order","title":"Review in Reading Order (a Filtered Review)","path":"prompt/c020_review_in_reading_order.md"}
+{"id":"c021","name":"course_project_deliverables","title":"Course Project Deliverables: Requirements, Appendix, Package, Video","path":"prompt/c021_course_project_deliverables.md"}
+{"id":"c022","name":"long_running_agent_campaign","title":"Running a Long-Lived Experiment Campaign: Reversible, Delivered, Ledgered","path":"prompt/c022_long_running_agent_campaign.md"}

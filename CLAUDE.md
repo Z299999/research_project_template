@@ -87,6 +87,8 @@ Files in `prompt/` are reusable prompts invoked by ID:
   (a filtration), never all at once; check every forward promise at the end
 - **c021** — Course project deliverables: requirements audit from every source,
   short report plus long appendix, one self-testing archive, video cut from its transcript
+- **c022** — Long-lived experiment campaign: every state restorable, every intervention
+  verified at the subject and ledgered, main line defined and conditions frozen before counting
 
 Usage: "perform c000 on b00006 chapter 3" means run the reading review prompt on that source.
 
