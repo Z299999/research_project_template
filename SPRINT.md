@@ -446,3 +446,29 @@ The retrospective drew on:
 8. keep a retreat.
 
 `c022` still governs the campaign once the subject lives.
+
+## Lookback at `#40`
+
+**1. What did they claim?**
+
+- `#36` `c022`: a long-lived campaign keeps every state restorable, checks each intervention at the subject, keeps a ledger, and fixes the main line before counting. `command_list.jsonl` lists prompts through `c022`.
+- `#37` the 12-12 entry for that campaign.
+- `#38` `c023`: build a physical device beside its simulator, with facts tagged, one interface in raw units, rules for irreversible moves, a fabrication loop, validated instruments, and teleop before the first life. All three lists run through `c023`.
+- `#39` the 12-12 entry for that build.
+
+**2. Is each still true?**
+
+- `#36`/`#37` were not re-tested in this stretch.
+- `#38`: the claim "the lists run through `c023`" holds. `CLAUDE.md`, `README.md` and `command_list.jsonl` were each checked by grep, not by eye. The `#35` drift is fixed.
+- `#38`, `c023` §2 ("no mapping layer lies between them") needs a refinement. The real-hardware side of the same project did use a mapping: from the subject's anonymous command vector to each part's target. That mapping did not cause drift, because both sides import it from one file. What drifts is a *copy*. The next unit (`c024` §1) states this, and `c023` stands as written for raw sensor units.
+- `#39` holds.
+
+**3. What was deferred?**
+
+`t01`–`t03` are as at `#35`. Nothing in `#36`–`#39` promised further work.
+
+**4. What are the next five for?**
+
+- `#41`: `c024`, on remote operation of the real device at the bench. It comes from the real-hardware controller project, the fourth distillation turn.
+- `#42`: its dated entry.
+- `#43`–`#45`: the remaining distillation turn.
