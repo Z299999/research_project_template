@@ -472,3 +472,48 @@ The retrospective drew on:
 - `#41`: `c024`, on remote operation of the real device at the bench. It comes from the real-hardware controller project, the fourth distillation turn.
 - `#42`: its dated entry.
 - `#43`–`#45`: the remaining distillation turn.
+
+## 2026-12-12: remote bring-up and driving of the same robot, distilled into `c024`
+
+**What the project did.** A separate agent session owned the real-hardware side of the robot from `c023`:
+- the bring-up of its bus and hobby servos, IMU, power monitor and camera;
+- driving and docking it through a remote shell;
+- the world-side pieces: the dock's power relay, the overhead camera, and the plan for a real-side server that mirrors the simulator's.
+
+The agent could not see the device. A beginner owner was in the room for some sessions and reported by message and photo.
+
+The retrospective drew on:
+- the agent's session transcripts and the owner's messages in them;
+- the controller's README, whose numbered lessons were written as each failure happened;
+- the git history of the controller and the world-server plan.
+
+**What it got wrong, by cost.**
+- *Commands that outlived their bound.* Motion scripts checked their clock between sensor reads. When the shared sensor bus froze on dock contact, a short step ran many times its length against the wall. Neither the bump check nor the stall check fired, because the wheels were slipping.
+- *A bus freeze with no recipe.* The first freeze was solved by trial; the second was a paste. Switching the relay alone later froze it too.
+- *Unchecked beliefs about parts.*
+  - A sign swap in the README drove the robot into its dock.
+  - A servo was on a different channel from the one documented.
+  - A direction stated by the owner was the reverse of what the camera showed.
+  - Renaming a duplicate ID by unplugging silenced the whole chain behind it.
+- *Calibrations lost to the mechanism.* One sweep to a servo's end slipped the camera's horn on its shaft, and every pan angle on record became wrong.
+- *A short gyro baseline.* One turn went several times past the angle asked for.
+- *States read from the wrong signal.* A charging light that lit for hours on a bad contact, and encoder counts that read as full motion against a wall.
+
+**What went right.**
+- Every lesson went into the README the hour it was paid for, numbered and dated, with the recovery recipe inline.
+- The device was claimed from the other sessions before each use and released afterwards, including when it was unreachable.
+- No motion without the owner's yes in the session.
+- Directions settled by a hand-set middle pose plus small steps checked on frames.
+- The real-side server planned before any code, mirroring the simulator by import rather than by copy.
+
+**What was distilled.** `c024`, in eight sections:
+1. wall-clock bounds;
+2. bus freezes and their recovery;
+3. identifying parts;
+4. direction and range from a second observer;
+5. drifting sensors;
+6. states as trends;
+7. the real-side server mirrors the simulator by import;
+8. claiming the device and getting a yes.
+
+`c023` still governs the build and the simulator; `c022` governs the campaign.
