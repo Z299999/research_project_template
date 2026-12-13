@@ -28,6 +28,20 @@ Write it in six moves, joined by connectives (*by contrast*, *therefore*):
 - No claim stronger than the data. If the agents were seen competing, say they competed. Don't say they "came to regard" one another as anything.
 - Count the words against the venue's limit before the last day.
 
+## Choose the framing by the kind of paper
+
+This checklist came from a position paper with hypotheses. A second paper, a short simulation
+study of a new control method, applied the checklist as written: it introduced three numbered
+hypotheses on the day before its deadline. The owner then reframed it the next day.
+
+- **A method or benchmark paper is results-oriented.** Its "hypothesis" is only "the method works", so do not state H1–H3.
+  - End the introduction with one paragraph: "We propose X. In a study of Y it works well in three respects:".
+  - Give the respects as a short list. Each item names a regime and the result in it.
+  - Each literature paragraph still ends on its gap.
+- **A position or explanatory paper keeps hypotheses**, placed and paired as below.
+- **Decide the kind in week one.** It sets the introduction, the figure claims (`c019` §5) and the discussion headings.
+- **Open the first sentence of the abstract and the introduction at the level of the field.** Start with the broad problem, then narrow to the specific method. A first sentence that names the technique reads as too deep.
+
 ## Introduction
 
 - Each paragraph runs literature → gap → the research question or hypothesis that gap motivates, in place.

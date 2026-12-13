@@ -62,8 +62,39 @@ Attach a reference image. Then:
 - A figure that crowds the column looks worse than a smaller one with white space around it.
 - Prefer LaTeX subfigures, or panel labels the text can cite ("Fig. 3E"). Panel-level references make claims checkable.
 
+## 5. What each figure is for
+
+These rules come from a second short paper, a 4-page simulation study of a control method. The
+owner gave them in one evening, and the figure set was rebuilt around them.
+
+- **Every evidence figure supports or refutes one stated claim.** Name the claim in the first words of the caption. A figure that bears on no claim is either cut or moved to where it does another job.
+- **Figures do different jobs in different sections:**
+  - an *illustration* goes in the introduction or problem statement, for example a render of the system right after the first paragraph, so the reader has a picture before the argument;
+  - a *setup* figure goes in the design section;
+  - *evidence* goes in Results.
+- **One combined figure per section.** Use subfigures, not several scattered floats. LaTeX `subfig` or `subcaption` sets the panel titles in the paper's font.
+- **Evidence figures show the method.** A baseline-only panel that carries one number becomes text, or a dashed line on a method panel.
+- **Align the panels.**
+  - A panel stacked over another shares its left edge.
+  - Panels side by side share their top and bottom edges.
+  - All panels use the same frame style and line width.
+
+## 6. Figure scripts and rendering
+
+- **Figure scripts read cached results; they never re-simulate.**
+  - In the recorded run, one layout script re-ran about 85 s of physics simulation on every call.
+  - An alignment fix took 20 renders: about 27 minutes of simulation in one hour, and no number changed.
+  - Fix: a `simulate` step writes `runs/<name>.npz`, and the figure script only loads it. A layout change then takes seconds.
+- **Embed rendered frames at native resolution.** `matplotlib`'s `imshow` resamples to the `savefig` dpi (100 by default), so simulator renders and camera frames come out blurred inside a vector PDF.
+  - Pass `interpolation="none"` to embed the pixels unchanged.
+  - Check with `pdfimages -list paper.pdf`: the listed size should equal the source frame.
+- **No frame around renders and photos.** Use `ax.set_axis_off()` or hide the spines; a black box around a simulator image reads as a screenshot.
+
 ## Checklist
 
+- [ ] Every evidence figure names the claim it supports; the rest are illustration or setup
+- [ ] One combined figure per section; panels aligned, same frame style
+- [ ] Figure scripts load cached results; renders embedded at native resolution
 - [ ] Spec and reference image agreed before the first render
 - [ ] Framing and clock frozen before final renders
 - [ ] Axis arrows, names and units on every axis; equal panel sizes
