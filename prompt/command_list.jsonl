@@ -21,3 +21,4 @@
 {"id":"c020","name":"review_in_reading_order","title":"Review in Reading Order (a Filtered Review)","path":"prompt/c020_review_in_reading_order.md"}
 {"id":"c021","name":"course_project_deliverables","title":"Course Project Deliverables: Requirements, Appendix, Package, Video","path":"prompt/c021_course_project_deliverables.md"}
 {"id":"c022","name":"long_running_agent_campaign","title":"Running a Long-Lived Experiment Campaign: Reversible, Delivered, Ledgered","path":"prompt/c022_long_running_agent_campaign.md"}
+{"id":"c023","name":"physical_robot_with_simulator","title":"Building a Physical Robot Beside Its Simulator: Facts, Fabrication, and the Bench","path":"prompt/c023_physical_robot_with_simulator.md"}

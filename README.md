@@ -28,7 +28,7 @@ drafts/           — email drafts and planning notes for advisor communication
                     (d0001 sample included)
 feedbacks/        — advisor feedback notes and revision records
                     (f0001 sample included)
-prompt/           — reusable AI prompt templates (c000–c022)
+prompt/           — reusable AI prompt templates (c000–c023)
 tools/            — programs that enforce the practices, rather than describing them
   commit.py       — commits with the rules checked BEFORE the commit exists
   lookback.py     — every fifth work unit, re-check the previous five in writing
@@ -91,6 +91,7 @@ Claude Code session:
 | `c020` | Review in reading order: one reviewer fed part by part (a filtration), forward promises checked at the end |
 | `c021` | Course project deliverables: requirements audit, short report and long appendix, one self-testing archive, presentation video |
 | `c022` | Long-lived experiment campaign: restorable states, interventions verified and ledgered, lineage and freeze before counting |
+| `c023` | Physical robot beside its simulator: facts vs estimates, one raw-unit interface, irreversible-move rules, fabrication loop, validated instruments, teleop then wipe |
 
 Example: *"perform c003 on arXiv:2301.12345"*, *"perform c009 on 'Attention Is All You Need'"*, or *"perform c000 on b00005"*.
 

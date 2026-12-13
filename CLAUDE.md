@@ -89,6 +89,9 @@ Files in `prompt/` are reusable prompts invoked by ID:
   short report plus long appendix, one self-testing archive, video cut from its transcript
 - **c022** — Long-lived experiment campaign: every state restorable, every intervention
   verified at the subject and ledgered, main line defined and conditions frozen before counting
+- **c023** — Physical robot beside its simulator: every number a fact or a marked estimate,
+  one interface in raw units, hard rules for irreversible moves, confirm-before-print
+  fabrication, scoring instruments validated, rehearse by teleop then wipe
 
 Usage: "perform c000 on b00006 chapter 3" means run the reading review prompt on that source.
 
