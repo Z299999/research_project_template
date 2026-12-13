@@ -92,6 +92,9 @@ Files in `prompt/` are reusable prompts invoked by ID:
 - **c023** — Physical robot beside its simulator: every number a fact or a marked estimate,
   one interface in raw units, hard rules for irreversible moves, confirm-before-print
   fabrication, scoring instruments validated, rehearse by teleop then wipe
+- **c024** — Operating a real device remotely: every motion bounded by the wall clock, not a
+  sensor; bus-freeze recovery written in advance; channels, directions and ranges checked by a
+  second observer; states read from trends; the real server imports the simulator's interface
 
 Usage: "perform c000 on b00006 chapter 3" means run the reading review prompt on that source.
 
