@@ -350,6 +350,54 @@ results.
 
 **4. What are the next five for?**
 
-`#35` and `#36` distil the experiment side of the 12-09 paper (`c022` and its dated entry). The rest wait for the next source project's retrospective.
+`#36` and `#37` distil the experiment side of the 12-09 paper (`c022` and its dated entry). The rest wait for the next source project's retrospective.
 
 The stretch taught one thing: a list that is updated by hand in three places (`CLAUDE.md`, `README.md`, `command_list.jsonl`) drifts in the one nobody reads.
+
+## 2026-12-12: the experiment campaign behind the 12-09 paper, distilled into `c022`
+
+**What the project did.** A three-week campaign ran on one small machine and fed the 12-09 short paper. The experiment was its own repository and its own agent session. It involved:
+- long-lived agents in a simulated world, coached by other agent sessions;
+- rules and prices changed while it ran;
+- branches;
+- one shared world in its final phase.
+
+There were about 400 commits, 70% of them in the last six days. The retrospective drew on:
+- every message the owner wrote to the experiment session and to the coaches;
+- the git history;
+- the paper side's retrospective, which the two sessions cross-linked.
+
+**What it got wrong, by cost.**
+- *A state that could not be restored.* One subject's previous-night state had not been kept. The next day's phase needed it. The subject was rebuilt from an older point, and a whole episode fell off the main line. The owner was angry and set the rule: every subject and the world restorable to hours, a day or N episodes back.
+- *An intervention that never arrived.* A delivery bug meant one subject heard almost none of its coach's questions for a day. Its "coached" lives were in effect reward-only. This was found from the subject's own record, not the coach's.
+- *Lineage settled after the numbers left.* Four corrections reached the paper:
+  - world tests counted in the clock;
+  - a false start counted in the main line;
+  - an orphaned episode;
+  - pooled hours across conditions.
+
+  Each was right code answering an unsettled question (`c017` §5 is the paper side of this).
+- *A design that changed daily until four days before the deadline.* Each change was a good call, but each one moved the main line.
+- *Re-done work.*
+  - Overnight mining before a claims list existed.
+  - Stills re-shot several ways in an hour.
+  - Runs restored from the archive for re-renders, which filled the disk.
+- *Machine limits.* Parallel lives plus rendering once ran the machine out of memory. Late in the campaign the disk sat below its floor.
+
+**What went right.**
+- Full-rate ground truth meant any moment could be re-rendered days later from any camera.
+- One clock module turned every redefinition into one recompute.
+- Each number came from one script and one commit.
+- The archive was off-machine, uploaded in approved batches.
+- Prices were hidden from the subjects by design, and each change went to a csv.
+
+**What was distilled.** `c022`, in seven sections:
+1. reversible by construction;
+2. delivery verified at the subject;
+3. one intervention ledger, with design changes only on the owner's word;
+4. a smoke test with the real roster;
+5. lineage, branches and the freeze;
+6. moments as data, including render checks and the video;
+7. one large job per machine.
+
+`c008` still governs batch experiments; `c022` is for campaigns whose state is the result.
