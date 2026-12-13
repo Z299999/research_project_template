@@ -81,7 +81,12 @@ Files in `prompt/` are reusable prompts invoked by ID:
   plus a diff against the last approved baseline (`tools/paperdiff.py`), commit the
   step alone; never remove content or reword the owner's text unasked
 - **c018** — Empirical short paper checklist, section by section
-- **c019** — Figures and captions: spec and reference image before drawing
+- **c019** — Figures and captions: spec and reference image before drawing; every
+  evidence figure names its claim; figure scripts load cached results
+- **c020** — Review in reading order: feed one reviewer the document part by part
+  (a filtration), never all at once; check every forward promise at the end
+- **c021** — Course project deliverables: requirements audit from every source,
+  short report plus long appendix, one self-testing archive, video cut from its transcript
 
 Usage: "perform c000 on b00006 chapter 3" means run the reading review prompt on that source.
 

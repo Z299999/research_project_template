@@ -28,7 +28,7 @@ drafts/           — email drafts and planning notes for advisor communication
                     (d0001 sample included)
 feedbacks/        — advisor feedback notes and revision records
                     (f0001 sample included)
-prompt/           — reusable AI prompt templates (c000–c019)
+prompt/           — reusable AI prompt templates (c000–c021)
 tools/            — programs that enforce the practices, rather than describing them
   commit.py       — commits with the rules checked BEFORE the commit exists
   lookback.py     — every fifth work unit, re-check the previous five in writing
@@ -87,7 +87,9 @@ Claude Code session:
 | `c016` | The decisive first calculation: run the one check that decides novelty before committing to a problem |
 | `c017` | Writing with a human author: the approval loop (one step, diff vs last approved, explicit yes, commit), and planning the season |
 | `c018` | Empirical short paper checklist: abstract in six moves, RQs in place, claim-sentence Results, why-Discussion, wording |
-| `c019` | Figures and captions: spec and reference image first, axes and panels, one-sentence pipeline captions |
+| `c019` | Figures and captions: spec and reference image first, axes and panels, one-sentence pipeline captions, one claim per evidence figure, cached figure scripts |
+| `c020` | Review in reading order: one reviewer fed part by part (a filtration), forward promises checked at the end |
+| `c021` | Course project deliverables: requirements audit, short report and long appendix, one self-testing archive, presentation video |
 
 Example: *"perform c003 on arXiv:2301.12345"*, *"perform c009 on 'Attention Is All You Need'"*, or *"perform c000 on b00005"*.
 

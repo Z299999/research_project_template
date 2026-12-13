@@ -273,3 +273,57 @@ The retrospective drew on:
 **4. What are the next five for?**
 
 Nothing is planned. The next source project's retrospective decides.
+
+## 2026-12-12: a course project with a short report and a long appendix, distilled into `c020`–`c021`
+
+**What the project did.** A two-person graduate course project ran for about four weeks: a
+simulation study of a control method, one human owner, and a collaborator who directed simulations
+through the shared posts. It produced:
+- six experiments;
+- a 4-page report that went through 13 versions, 10 of them posted;
+- a 3-minute narrated video;
+- an 80-page appendix with full code and data listings;
+- one submission archive.
+
+There were 66 commits, 20 of them in the final three days. The retrospective drew on every
+message the owner wrote, the cut log, the transcript's tool timings and the git history.
+
+**What it got wrong, by cost.**
+- *A template rule applied outside its kind.* The report was revised with `c018`, which came from
+  a hypothesis-driven position paper. The revision added three numbered hypotheses to a method
+  paper the day before its deadline. The next day the owner reframed it as results-oriented ("We
+  propose X; it works well in three respects"). Each figure caption, the discussion headings and
+  the introduction were rewritten twice.
+- *A requirement found the day before the deadline.* The appendix was required by the syllabus
+  alone. The handout and the submission page did not mention it. It was found only when the owner
+  asked, and it was written overnight. The two documents also gave different video limits.
+- *Figure scripts that re-simulated.* A layout script re-ran about 85 s of physics on every
+  call. One evening of panel alignment cost about 27 minutes of simulation that changed no number.
+- *Blurred renders in the PDF.* Simulator frames were resampled at the plotting default of
+  100 dpi. The owner spotted it by eye.
+- *Whole-document review.* The near-final version had been read whole and judged ready. A review
+  that read it in order then found a figure cited for numbers it does not show, a recommendation
+  a later table contradicts, and a condition whose result had been cut.
+- *Small packaging slips:*
+  - a repository URL the owner did not want shared;
+  - a video 6 s over its limit;
+  - a shared attachment that opened instead of downloading.
+
+**What was distilled.**
+- `c020` is the reading-order review. It feeds one reviewer the document part by part, like a
+  filtration: at each point the reviewer has seen only the past. The owner made it a standing
+  rule.
+- `c021` covers course deliverables: the requirements audit, the short report with a long
+  appendix, the identical self-testing archive, the video cut from its transcript, and links
+  tested as the recipient.
+- `c018` gains a first section: choose results-oriented or hypothesis framing by the kind of
+  paper, in week one.
+- `c019` gains §5–§6:
+  - every evidence figure names the claim it supports;
+  - one combined figure per section;
+  - figure scripts load cached results;
+  - renders are embedded at native resolution.
+
+What went right needed no new prompt. Experiments posted as soon as they ran (`c008`) gave the
+collaborator a place to direct them. The cut log (`c017`) became the appendix's list of cut
+results.
